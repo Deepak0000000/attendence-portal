@@ -10,5 +10,10 @@ wheels/
 atenv
 
 
-
 experiments
+
+# secret file
+
+.env
+
+.streamlit
