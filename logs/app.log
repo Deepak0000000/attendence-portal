@@ -1,0 +1,385 @@
+2026-04-06 18:09:16,617 | ERROR | Attendence.clients | clients.py:42 | create_github_repo() | Failed to create GitHub repo client
+Traceback (most recent call last):
+  File "C:\attendencesys\Attendence\clients.py", line 39, in create_github_repo
+    repo = gh.get_user(username).get_repo(repo_name)
+           ~~~~~~~~~~~^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\MainClass.py", line 413, in get_user
+    return github.NamedUser.NamedUser(self.__requester, url=url).complete()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 569, in __init__
+    self.complete()
+    ~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 601, in complete
+    self._completeIfNeeded()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 610, in _completeIfNeeded
+    self.__complete()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 615, in __complete
+    headers, data = self._requester.requestJsonAndCheck("GET", self._url.value, headers=self.__completeHeaders)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 623, in requestJsonAndCheck
+    return self.__check(
+           ~~~~~~~~~~~~^
+        *self.requestJson(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 853, in __check
+    raise self.createException(status, responseHeaders, data)
+github.GithubException.BadCredentialsException: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 18:17:38,691 | ERROR | Attendence.clients | clients.py:42 | create_github_repo() | Failed to create GitHub repo client
+Traceback (most recent call last):
+  File "C:\attendencesys\Attendence\clients.py", line 39, in create_github_repo
+    repo = gh.get_user(username).get_repo(repo_name)
+           ~~~~~~~~~~~^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\MainClass.py", line 413, in get_user
+    return github.NamedUser.NamedUser(self.__requester, url=url).complete()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 569, in __init__
+    self.complete()
+    ~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 601, in complete
+    self._completeIfNeeded()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 610, in _completeIfNeeded
+    self.__complete()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 615, in __complete
+    headers, data = self._requester.requestJsonAndCheck("GET", self._url.value, headers=self.__completeHeaders)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 623, in requestJsonAndCheck
+    return self.__check(
+           ~~~~~~~~~~~~^
+        *self.requestJson(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 853, in __check
+    raise self.createException(status, responseHeaders, data)
+github.GithubException.BadCredentialsException: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 18:23:18,155 | ERROR | Attendence.clients | clients.py:42 | create_github_repo() | Failed to create GitHub repo client
+Traceback (most recent call last):
+  File "C:\attendencesys\Attendence\clients.py", line 39, in create_github_repo
+    repo = gh.get_user(username).get_repo(repo_name)
+           ~~~~~~~~~~~^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\MainClass.py", line 413, in get_user
+    return github.NamedUser.NamedUser(self.__requester, url=url).complete()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 569, in __init__
+    self.complete()
+    ~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 601, in complete
+    self._completeIfNeeded()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 610, in _completeIfNeeded
+    self.__complete()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 615, in __complete
+    headers, data = self._requester.requestJsonAndCheck("GET", self._url.value, headers=self.__completeHeaders)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 623, in requestJsonAndCheck
+    return self.__check(
+           ~~~~~~~~~~~~^
+        *self.requestJson(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 853, in __check
+    raise self.createException(status, responseHeaders, data)
+github.GithubException.BadCredentialsException: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 18:38:10,929 | ERROR | Attendence.clients | clients.py:55 | create_github_repo() | Failed to create GitHub repo client
+Traceback (most recent call last):
+  File "C:\attendencesys\Attendence\clients.py", line 42, in create_github_repo
+    logger.info(f"Authenticated GitHub user: {user.login}")
+                                              ^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\AuthenticatedUser.py", line 294, in login
+    self._completeIfNotSet(self._login)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 606, in _completeIfNotSet
+    self._completeIfNeeded()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 610, in _completeIfNeeded
+    self.__complete()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 615, in __complete
+    headers, data = self._requester.requestJsonAndCheck("GET", self._url.value, headers=self.__completeHeaders)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 623, in requestJsonAndCheck
+    return self.__check(
+           ~~~~~~~~~~~~^
+        *self.requestJson(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 853, in __check
+    raise self.createException(status, responseHeaders, data)
+github.GithubException.BadCredentialsException: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 18:47:15,655 | ERROR | Attendence.clients | clients.py:55 | create_github_repo() | Failed to create GitHub repo client
+Traceback (most recent call last):
+  File "C:\attendencesys\Attendence\clients.py", line 42, in create_github_repo
+    logger.info(f"Authenticated GitHub user: {user.login}")
+                                              ^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\AuthenticatedUser.py", line 294, in login
+    self._completeIfNotSet(self._login)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 606, in _completeIfNotSet
+    self._completeIfNeeded()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 610, in _completeIfNeeded
+    self.__complete()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 615, in __complete
+    headers, data = self._requester.requestJsonAndCheck("GET", self._url.value, headers=self.__completeHeaders)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 623, in requestJsonAndCheck
+    return self.__check(
+           ~~~~~~~~~~~~^
+        *self.requestJson(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 853, in __check
+    raise self.createException(status, responseHeaders, data)
+github.GithubException.BadCredentialsException: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 18:50:40,481 | ERROR | Attendence.clients | clients.py:55 | create_github_repo() | Failed to create GitHub repo client
+Traceback (most recent call last):
+  File "C:\attendencesys\Attendence\clients.py", line 42, in create_github_repo
+    logger.info(f"Authenticated GitHub user: {user.login}")
+                                              ^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\AuthenticatedUser.py", line 294, in login
+    self._completeIfNotSet(self._login)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 606, in _completeIfNotSet
+    self._completeIfNeeded()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 610, in _completeIfNeeded
+    self.__complete()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 615, in __complete
+    headers, data = self._requester.requestJsonAndCheck("GET", self._url.value, headers=self.__completeHeaders)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 623, in requestJsonAndCheck
+    return self.__check(
+           ~~~~~~~~~~~~^
+        *self.requestJson(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 853, in __check
+    raise self.createException(status, responseHeaders, data)
+github.GithubException.BadCredentialsException: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 18:56:08,861 | ERROR | Attendence.clients | clients.py:55 | create_github_repo() | Failed to create GitHub repo client
+Traceback (most recent call last):
+  File "C:\attendencesys\Attendence\clients.py", line 42, in create_github_repo
+    logger.info(f"Authenticated GitHub user: {user.login}")
+                                              ^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\AuthenticatedUser.py", line 294, in login
+    self._completeIfNotSet(self._login)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 606, in _completeIfNotSet
+    self._completeIfNeeded()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 610, in _completeIfNeeded
+    self.__complete()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 615, in __complete
+    headers, data = self._requester.requestJsonAndCheck("GET", self._url.value, headers=self.__completeHeaders)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 623, in requestJsonAndCheck
+    return self.__check(
+           ~~~~~~~~~~~~^
+        *self.requestJson(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 853, in __check
+    raise self.createException(status, responseHeaders, data)
+github.GithubException.BadCredentialsException: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:02:12,737 | ERROR | Attendence.clients | clients.py:55 | create_github_repo() | Failed to create GitHub repo client
+Traceback (most recent call last):
+  File "C:\attendencesys\Attendence\clients.py", line 42, in create_github_repo
+    logger.info(f"Authenticated GitHub user: {user.login}")
+                                              ^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\AuthenticatedUser.py", line 294, in login
+    self._completeIfNotSet(self._login)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 606, in _completeIfNotSet
+    self._completeIfNeeded()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 610, in _completeIfNeeded
+    self.__complete()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 615, in __complete
+    headers, data = self._requester.requestJsonAndCheck("GET", self._url.value, headers=self.__completeHeaders)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 623, in requestJsonAndCheck
+    return self.__check(
+           ~~~~~~~~~~~~^
+        *self.requestJson(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 853, in __check
+    raise self.createException(status, responseHeaders, data)
+github.GithubException.BadCredentialsException: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:12:42,608 | ERROR | Attendence.clients | clients.py:55 | create_github_repo() | Failed to create GitHub repo client
+Traceback (most recent call last):
+  File "C:\attendencesys\Attendence\clients.py", line 42, in create_github_repo
+    logger.info(f"Authenticated GitHub user: {user.login}")
+                                              ^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\AuthenticatedUser.py", line 294, in login
+    self._completeIfNotSet(self._login)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 606, in _completeIfNotSet
+    self._completeIfNeeded()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 610, in _completeIfNeeded
+    self.__complete()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 615, in __complete
+    headers, data = self._requester.requestJsonAndCheck("GET", self._url.value, headers=self.__completeHeaders)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 623, in requestJsonAndCheck
+    return self.__check(
+           ~~~~~~~~~~~~^
+        *self.requestJson(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 853, in __check
+    raise self.createException(status, responseHeaders, data)
+github.GithubException.BadCredentialsException: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:19:00,523 | ERROR | Attendence.clients | clients.py:55 | create_github_repo() | Failed to create GitHub repo client
+Traceback (most recent call last):
+  File "C:\attendencesys\Attendence\clients.py", line 42, in create_github_repo
+    logger.info(f"Authenticated GitHub user: {user.login}")
+                                              ^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\AuthenticatedUser.py", line 294, in login
+    self._completeIfNotSet(self._login)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 606, in _completeIfNotSet
+    self._completeIfNeeded()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 610, in _completeIfNeeded
+    self.__complete()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 615, in __complete
+    headers, data = self._requester.requestJsonAndCheck("GET", self._url.value, headers=self.__completeHeaders)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 623, in requestJsonAndCheck
+    return self.__check(
+           ~~~~~~~~~~~~^
+        *self.requestJson(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 853, in __check
+    raise self.createException(status, responseHeaders, data)
+github.GithubException.BadCredentialsException: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:19:37,189 | ERROR | Attendence.clients | clients.py:55 | create_github_repo() | Failed to create GitHub repo client
+Traceback (most recent call last):
+  File "C:\attendencesys\Attendence\clients.py", line 42, in create_github_repo
+    logger.info(f"Authenticated GitHub user: {user.login}")
+                                              ^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\AuthenticatedUser.py", line 294, in login
+    self._completeIfNotSet(self._login)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 606, in _completeIfNotSet
+    self._completeIfNeeded()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 610, in _completeIfNeeded
+    self.__complete()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\GithubObject.py", line 615, in __complete
+    headers, data = self._requester.requestJsonAndCheck("GET", self._url.value, headers=self.__completeHeaders)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 623, in requestJsonAndCheck
+    return self.__check(
+           ~~~~~~~~~~~~^
+        *self.requestJson(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\attendencesys\atenv\Lib\site-packages\github\Requester.py", line 853, in __check
+    raise self.createException(status, responseHeaders, data)
+github.GithubException.BadCredentialsException: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:20:32,846 | ERROR | Attendence.clients | clients.py:55 | create_github_repo() | Failed to create GitHub repo client
+Traceback (most recent call last):
+  File "C:\attendencesys\Attendence\clients.py", line 42, in create_github_repo
+    logger.info(f"Authenticated GitHub user: {user.login}")
+                                              ^^^^^^^^^^
+  File "C:\Users\DEEP\AppData\Roaming\Python\Python313\site-packages\github\AuthenticatedUser.py", line 294, in login
+    self._completeIfNotSet(self._login)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\DEEP\AppData\Roaming\Python\Python313\site-packages\github\GithubObject.py", line 606, in _completeIfNotSet
+    self._completeIfNeeded()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\DEEP\AppData\Roaming\Python\Python313\site-packages\github\GithubObject.py", line 610, in _completeIfNeeded
+    self.__complete()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\DEEP\AppData\Roaming\Python\Python313\site-packages\github\GithubObject.py", line 615, in __complete
+    headers, data = self._requester.requestJsonAndCheck("GET", self._url.value, headers=self.__completeHeaders)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DEEP\AppData\Roaming\Python\Python313\site-packages\github\Requester.py", line 623, in requestJsonAndCheck
+    return self.__check(
+           ~~~~~~~~~~~~^
+        *self.requestJson(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\DEEP\AppData\Roaming\Python\Python313\site-packages\github\Requester.py", line 853, in __check
+    raise self.createException(status, responseHeaders, data)
+github.GithubException.BadCredentialsException: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:21:45,764 | WARNING | Attendence.clients | clients.py:58 | create_github_repo() | Failed to create GitHub repo client: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:21:45,765 | INFO | Attendence.clients | clients.py:59 | create_github_repo() | GitHub features will be disabled.
+2026-04-06 19:24:33,570 | WARNING | Attendence.clients | clients.py:58 | create_github_repo() | Failed to create GitHub repo client: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:24:33,571 | INFO | Attendence.clients | clients.py:59 | create_github_repo() | GitHub features will be disabled.
+2026-04-06 19:25:23,604 | WARNING | Attendence.clients | clients.py:58 | create_github_repo() | Failed to create GitHub repo client: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:25:23,604 | INFO | Attendence.clients | clients.py:59 | create_github_repo() | GitHub features will be disabled.
+2026-04-06 19:25:25,931 | WARNING | Attendence.clients | clients.py:58 | create_github_repo() | Failed to create GitHub repo client: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:25:25,932 | INFO | Attendence.clients | clients.py:59 | create_github_repo() | GitHub features will be disabled.
+2026-04-06 19:25:29,132 | WARNING | Attendence.clients | clients.py:58 | create_github_repo() | Failed to create GitHub repo client: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:25:29,133 | INFO | Attendence.clients | clients.py:59 | create_github_repo() | GitHub features will be disabled.
+2026-04-06 19:30:28,447 | WARNING | Attendence.clients | clients.py:58 | create_github_repo() | Failed to create GitHub repo client: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:30:28,448 | INFO | Attendence.clients | clients.py:59 | create_github_repo() | GitHub features will be disabled.
+2026-04-06 19:31:54,983 | WARNING | Attendence.clients | clients.py:58 | create_github_repo() | Failed to create GitHub repo client: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:31:54,986 | INFO | Attendence.clients | clients.py:59 | create_github_repo() | GitHub features will be disabled.
+2026-04-06 19:31:55,847 | WARNING | Attendence.clients | clients.py:58 | create_github_repo() | Failed to create GitHub repo client: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-04-06 19:31:55,848 | INFO | Attendence.clients | clients.py:59 | create_github_repo() | GitHub features will be disabled.

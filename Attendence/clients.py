@@ -6,6 +6,7 @@ from .logger import get_logger
 
 logger = get_logger(__name__)
 
+
 def create_supabase_client():
     """
     Create and return a supabase client using st.secrets or env variables.
@@ -21,6 +22,7 @@ def create_supabase_client():
         logger.exception("Failed to create Supabase client")
         raise
 
+
 def create_github_repo():
     """
     Create and return a (Github, repo) tuple.
@@ -28,16 +30,31 @@ def create_github_repo():
     """
     try:
         token = get_env("GITHUB_TOKEN")
-        username = get_env("GITHUB_USERNAME")
         repo_name = get_env("GITHUB_REPO")
 
-        if not token or not username or not repo_name:
-            logger.info("GitHub credentials not fully configured; GitHub features will be disabled.")
+        # ❌ username not needed
+        if not token or not repo_name:
+            logger.info(
+                "GitHub credentials not fully configured; GitHub features will be disabled.")
             return None, None
 
         gh = Github(token)
-        repo = gh.get_user(username).get_repo(repo_name)
+
+        # ✅ DEBUG (very important)
+        user = gh.get_user()
+        logger.info(f"Authenticated GitHub user: {user.login}")
+
+        # ✅ Try to get repo, else create it
+        try:
+            repo = user.get_repo(repo_name)
+            logger.info(f"Using existing repo: {repo.name}")
+        except Exception:
+            repo = user.create_repo(repo_name)
+            logger.info(f"Created new repo: {repo.name}")
+
         return gh, repo
-    except Exception:
-        logger.exception("Failed to create GitHub repo client")
-        raise
+
+    except Exception as e:
+        logger.warning(f"Failed to create GitHub repo client: {str(e)}")
+        logger.info("GitHub features will be disabled.")
+        return None, None

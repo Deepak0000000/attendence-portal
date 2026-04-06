@@ -12,6 +12,10 @@ atenv
 
 experiments
 
+# logs and backup repository
+logs/
+backup-repo/
+
 # secret file
 .env
 
